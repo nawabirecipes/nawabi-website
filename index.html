@@ -39,7 +39,9 @@ h1,h2,h3{font-family:'El Messiri',Georgia,serif}
 .main-nav a{padding:10px 16px!important;font-size:15px}
 h2{font-size:34px!important;line-height:1.15!important}
 #story h2{font-size:32px!important}
-.story-logo{width:170px!important}
+.story-logo-wrap{flex:0 0 100%!important;justify-content:center!important}
+.story-logo{width:min(250px,70vw)!important}
+#story>div{gap:28px!important}
 section:not(#top)>div{padding-top:52px!important;padding-bottom:52px!important}
 #story p{font-size:18px!important}
 #faq{padding-bottom:110px!important}
@@ -118,7 +120,7 @@ footer>div{flex-direction:column;text-align:center}footer>div>div{text-align:cen
 
 <section id="story" style="background: #F6EBD9; color: #3A2118">
 <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
-<div style="flex: 0 1 300px; display: flex; justify-content: center"><img class="story-logo" src="images/logo.png" alt="Nawabi Recipes" loading="lazy" style="width: 300px; height: auto"></div>
+<div class="story-logo-wrap" style="flex: 0 1 300px; display: flex; justify-content: center"><img class="story-logo" src="images/logo.png" alt="Nawabi Recipes" loading="lazy" style="width: 226px; height: auto"></div>
 <div style="flex: 1 1 520px; min-width: 0">
 <p style="margin: 0 0 12px; color: #7A1F2B; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; font-size: 13px">Our story</p>
 <h2 style="margin: 0; font-size: 48px; line-height: 1.1; color: #7A1F2B">Some recipes are written down. Ours were passed down.</h2>
