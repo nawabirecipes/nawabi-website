@@ -62,7 +62,7 @@ footer>div{flex-direction:column;text-align:center}footer>div>div{text-align:cen
 <a href="#trays" class="nav-link" style="text-decoration: none; color: #F6EBD9">Our trays</a>
 <a href="#pickup" class="nav-link" style="text-decoration: none; color: #F6EBD9">Pickup &amp; delivery</a>
 <a href="#faq" class="nav-link" style="text-decoration: none; color: #F6EBD9">Questions</a>
-<a href="#order" style="text-decoration: none; background: #C8902E; color: #2B1A14; padding: 12px 22px; border-radius: 999px; font-weight: 600">Order a tray</a>
+<a class="order-link" href="#order" style="text-decoration: none; background: #C8902E; color: #2B1A14; padding: 12px 22px; border-radius: 999px; font-weight: 600">Order a tray</a>
 </nav>
 </div>
 </header>
@@ -83,7 +83,7 @@ footer>div{flex-direction:column;text-align:center}footer>div>div{text-align:cen
 <span class="pearls" aria-hidden="true" style="margin: -4px 0 24px; width: 240px"></span>
 <p class="hero-desc" style="margin: 0 0 32px; font-size: 19px; max-width: 520px">Egg halwa stirred for 6 hours by hand in asli ghee with milk and sugar, made in small batches. Order a party tray at least 48 hours ahead and pick it up fresh.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
-<a href="#order" style="text-decoration: none; background: #C8902E; color: #2B1A14; padding: 16px 30px; border-radius: 999px; font-weight: 600; font-size: 17px">Order a tray</a>
+<a class="order-link" href="#order" style="text-decoration: none; background: #C8902E; color: #2B1A14; padding: 16px 30px; border-radius: 999px; font-weight: 600; font-size: 17px">Order a tray</a>
 <a href="#story" style="text-decoration: none; border: 1.5px solid #F6EBD9; color: #F6EBD9; padding: 15px 28px; border-radius: 999px; font-weight: 600; font-size: 17px">Read our story</a>
 </div>
 </div>
@@ -93,7 +93,7 @@ footer>div{flex-direction:column;text-align:center}footer>div>div{text-align:cen
 <span class="pearls" aria-hidden="true" style="margin: -4px 0 24px; width: 240px"></span>
 <p class="hero-desc" style="margin: 0 0 32px; font-size: 19px; max-width: 520px">Rice simmered slowly in milk until rich and creamy, made by hand in small batches. Now available in party trays for your gatherings.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
-<a href="#order" style="text-decoration: none; background: #C8902E; color: #2B1A14; padding: 16px 30px; border-radius: 999px; font-weight: 600; font-size: 17px">Order a tray</a>
+<a class="order-link" href="#order" style="text-decoration: none; background: #C8902E; color: #2B1A14; padding: 16px 30px; border-radius: 999px; font-weight: 600; font-size: 17px">Order a tray</a>
 <a href="#story" style="text-decoration: none; border: 1.5px solid #F6EBD9; color: #F6EBD9; padding: 15px 28px; border-radius: 999px; font-weight: 600; font-size: 17px">Read our story</a>
 </div>
 </div>
@@ -103,7 +103,7 @@ footer>div{flex-direction:column;text-align:center}footer>div>div{text-align:cen
 <span class="pearls" aria-hidden="true" style="margin: -4px 0 24px; width: 240px"></span>
 <p class="hero-desc" style="margin: 0 0 32px; font-size: 19px; max-width: 520px">Fresh carrots cooked slowly in milk and asli ghee until rich and glossy, made by hand in small batches. Now available in party trays for your gatherings.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
-<a href="#order" style="text-decoration: none; background: #C8902E; color: #2B1A14; padding: 16px 30px; border-radius: 999px; font-weight: 600; font-size: 17px">Order a tray</a>
+<a class="order-link" href="#order" style="text-decoration: none; background: #C8902E; color: #2B1A14; padding: 16px 30px; border-radius: 999px; font-weight: 600; font-size: 17px">Order a tray</a>
 <a href="#story" style="text-decoration: none; border: 1.5px solid #F6EBD9; color: #F6EBD9; padding: 15px 28px; border-radius: 999px; font-weight: 600; font-size: 17px">Read our story</a>
 </div>
 </div>
@@ -258,7 +258,7 @@ footer>div{flex-direction:column;text-align:center}footer>div>div{text-align:cen
 <a class="order-link mobile-bar hide" href="#order">Order a tray</a>
 <script>
 // PASTE YOUR SQUARE ORDERING LINK BETWEEN THE QUOTES BELOW
-var ORDER_URL = "";
+var ORDER_URL = "https://nawabi---family-recipes.square.site/";
 (function(){
   var links=document.querySelectorAll('.order-link');
   links.forEach(function(a){ a.href = ORDER_URL || 'mailto:info@nawabirecipes.com?subject=Nawabi%20order'; });
